@@ -113,3 +113,5 @@ Mauricio
 * assist with remaining frontend/backend tasks
 ### Day 5
 * update readMe, deploy to heroku
+
+<img src="./images/login.gif" alt="login">
