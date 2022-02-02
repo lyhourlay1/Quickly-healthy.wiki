@@ -1,5 +1,8 @@
 # Technical Overview
 
+#### Latest release
+> v0.0.1
+
 ## Table of contents
 ### 1. [Developer Commentary](https://github.com/lyhourlay1/Quickly-healthy/wiki/Developers)
    > Shows how the developers got together to build this application.
