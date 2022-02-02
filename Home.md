@@ -1,12 +1,12 @@
 # Technical Overview
 
 ## Table of contents
-### 1. [Developer Commentary](https://github.com/mjlomeli/NitradoAPI/wiki#creating-an-api-key)
+### 1. [Developer Commentary](https://github.com/lyhourlay1/Quickly-healthy/wiki/Developers)
    > Shows how the developers got together to build this application.
-### 2. [Frontend](https://github.com/mjlomeli/NitradoAPI/wiki/Getting-Started)
+### 2. [Frontend](https://github.com/lyhourlay1/Quickly-healthy/wiki/Frontend)
    > Shows details of each widget and its implementation.
-### 3. [Backend Routes](https://github.com/mjlomeli/NitradoAPI/wiki/Services)
+### 3. [Backend Routes](https://github.com/lyhourlay1/Quickly-healthy/wiki/Backend)
    > Lists each backend route from the API.
-### 4. [Extras](https://github.com/mjlomeli/NitradoAPI/wiki/GameServer)
+### 4. [Extras](https://github.com/lyhourlay1/Quickly-healthy/wiki/Extras)
    > Additional details not related to the above.
 
