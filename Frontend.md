@@ -22,7 +22,27 @@ Frontend Technologies: React/Node.js and Google Maps API
 
 # Components
 
+## Map
+The Map component takes in a list of doctors and the current user. The doctors contain coordinates of their offices. 
+The map omits providers which do not cover the current user's insurance.
+
+```javascript
+<Map doctors={doctors} currentUser={currentUser} />
+```
+
+<img src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/map.png" alt="map" ><br />
+<img src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/providers.png" alt="map" ><br />
+
+
 ## Alerts
+
+Alerts can be created at any component as they exist at the root level ready to begin notifying.
+Alerts take in a type: String and a message: String. 
+
+|Type| Context |
+|---|---|
+|'success'| A green colored alert signifying a successful action. |
+|'error'| A red colored alert alerting the user of a system or user error. |
 
 ```javascript
 createAlert: (type, message) => dispatch(createAlert(type, message))
