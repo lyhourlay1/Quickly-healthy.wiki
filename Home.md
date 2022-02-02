@@ -11,5 +11,5 @@
    > Additional details not related to the above.
 
 
-## Latest release
+# Latest release
 > <a href="https://github.com/lyhourlay1/Quickly-healthy/releases/tag/v0.0.1">v0.0.1<a/>
