@@ -47,7 +47,7 @@ Alerts take in a type: String and a message: String.
 ```javascript
 createAlert: (type, message) => dispatch(createAlert(type, message))
 ```
-<img width="500" src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/alert.png" alt="alert" ><br />
+<img src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/alert.png" alt="alert" ><br />
 
 <br />
 <br />
