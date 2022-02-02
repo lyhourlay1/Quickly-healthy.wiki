@@ -62,9 +62,9 @@ challenges are expressed in the following ideals:
 
 # WireFrames
 
-<img src="https://github.com/lyhourlay1/Quickly-healthy/blob/main/assets/wireframes/splash.jpg" alt="wireframe" >
+<img width="500px" src="https://github.com/lyhourlay1/Quickly-healthy/blob/main/assets/wireframes/splash.jpg?raw=true" alt="wireframe" >
 <br />
-<img src="https://github.com/lyhourlay1/Quickly-healthy/blob/main/assets/wireframes/home.jpg" alt="home">
+<img width="500px" src="https://github.com/lyhourlay1/Quickly-healthy/blob/main/assets/wireframes/home.jpg?raw=true" alt="home">
 <br />
 
 # Technologies and Technical Challenges
