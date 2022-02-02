@@ -7,10 +7,44 @@
 * NoSQL database provides benefits to developers like availbility, simple,
   inexpensive to query, and flexible model.
 
-### Map API
 
-* We will be using MAP API from google to include the location of doctors and to
-  allow user to find the doctor by location.
+### `session`
+- ```POST /api/session``` - Login.
+- ```DELETE /api/session``` - Logout.
+
+
+### `users`
+- ```GET /api/users/:user_id``` - Fetches a user's information.
+- ```POST /api/users``` - Sign up.
+- ```PATCH /api/users/:user_id``` - Updates a user's information.
+- ```POST /api/users/:id/files``` - Adds a file for a user.
+
+### `appointments`
+- ```GET /api/appointments``` - Fetches the appointments index.
+- ```GET /api/appointments/user/:user_id``` - Fetches all appointments by user_id.
+- ```POST /api/appointments/user/:user_id``` - Creates a new appointment for user_id.
+- ```PATCH /api/appointments/user/:user_id``` - Updates an appointment's information.
+- ```DELETE /api/appointments/:id``` - Removes an appointment.
+
+### `doctors`
+- ```GET /api/doctors/:id``` - Fetches the doctor by id.
+- ```POST /api/doctors/:doctor_id``` - Creates a doctor.
+- ```PATCH /api/doctors/:doctor_id``` - Updates a doctor's data.
+- ```DELETE /api/doctors/:doctor_id``` - Deletes a doctor from the database having doctor_id.
+- ```POST /api/doctors/:id/files``` - Adds a file for a doctor.
+
+### `records`
+- ```GET /api/records/user/:user_id``` - Gets all records by user_id.
+- ```POST /api/records/user/:user_id``` - Adds a record to the user.
+- ```PATCH /api/records/user/:user_id``` - Updates a record of the user.
+- ```DELETE /api/records/user/:user_id``` - Removes a record from the user.
+
+### `images`
+- ```GET /api/doctors/:id/image``` - Fetches the doctor's profile image by doctor_id.
+- ```POST /api/doctor/:id/image``` - Adds the profile image for a doctor.
+- ```GET /api/users/:id/image``` - Gets the user's profile image by user_id.
+- ```POST /api/users/:id/image``` - Adds the profile image for a user.
+
 
 <table>
   <tr>
