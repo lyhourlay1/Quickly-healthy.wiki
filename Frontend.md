@@ -58,7 +58,7 @@ The map omits providers which do not cover the current user's insurance. In this
 <Map doctors={doctors} currentUser={currentUser} />
 ```
 
-<img width="400" src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/calendar.png" alt="map" ><br />
+<img width="400" src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/calendar.png" alt="calendar" ><br />
 
 
 ## Login
@@ -69,7 +69,7 @@ The map omits providers which do not cover the current user's insurance. In this
 <Map doctors={doctors} currentUser={currentUser} />
 ```
 
-<img width="250" src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/login.png" alt="map" ><br />
+<img width="250" src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/login.png" alt="login" ><br />
 
 ## Modal
 The Map component takes in a list of doctors and the current user. The doctors contain coordinates of their offices.
@@ -79,7 +79,7 @@ The map omits providers which do not cover the current user's insurance. In this
 <Map doctors={doctors} currentUser={currentUser} />
 ```
 
-<img src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/modal.png" alt="map" ><br />
+<img src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/modal.png" alt="modal" ><br />
 
 
 
