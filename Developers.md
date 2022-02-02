@@ -33,6 +33,8 @@ _Suggested by Mauricio Lomeli, QuicklyHealthy Fullstack Developer_
 
 The database can accept a lot of data formats, but there is room for one more. Images are widely downloaded from AWS but with recent events of AWS being down for days, the current database has enough storage to hold backups if AWS fails again. Its become a standard to make fail-safes for any references which have failed. 
 
+<br />
+<br />
 
 
 <table>
