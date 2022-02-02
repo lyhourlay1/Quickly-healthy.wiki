@@ -1,8 +1,5 @@
 # Technical Overview
 
-#### Latest release
-> <a href="https://github.com/lyhourlay1/Quickly-healthy/releases/tag/v0.0.1">v0.0.1<a/>
-
 ## Table of contents
 ### 1. [Developer Commentary](https://github.com/lyhourlay1/Quickly-healthy/wiki/Developers)
    > Shows how the developers got together to build this application.
@@ -13,3 +10,6 @@
 ### 4. [Extras](https://github.com/lyhourlay1/Quickly-healthy/wiki/Extras)
    > Additional details not related to the above.
 
+
+## Latest release
+> <a href="https://github.com/lyhourlay1/Quickly-healthy/releases/tag/v0.0.1">v0.0.1<a/>
