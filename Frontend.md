@@ -20,6 +20,14 @@ Frontend Technologies: React/Node.js and Google Maps API
 * Implementing enough doctor seeds to give useful feedback and realistic circumstances when using the application
 
 
+# Components
+
+## Alerts
+
+```javascript
+createAlert: (type, message) => dispatch(createAlert(type, message))
+```
+
 
 <br />
 <br />
