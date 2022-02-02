@@ -79,7 +79,7 @@ The map omits providers which do not cover the current user's insurance. In this
 <Map doctors={doctors} currentUser={currentUser} />
 ```
 
-<img width="250" src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/modal.png" alt="map" ><br />
+<img width="1000" src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/modal.png" alt="map" ><br />
 
 
 
