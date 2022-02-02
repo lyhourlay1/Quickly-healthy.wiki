@@ -96,3 +96,33 @@ Frontend Technologies: React/Node.js and Google Maps API
 
 * We will be using MAP API from google to include the location of doctors and to
   allow user to find the doctor by location.
+
+<table>
+  <tr>
+      <td id="charis" align="center">
+         <a href="https://github.com/Eruanne2">
+         <img src="./images/easter-egg-profile.gif" width="100px;" alt=""/><br />
+         <sub><b>Charis Ginn</b></sub></a>
+      </td>
+      <td id="paulo" align="center">
+         <a href="https://www.linkedin.com/in/paulo-bocanegra">
+         <img src="https://secure.gravatar.com/avatar/c90a96bff8b9b6d8b373f26e17851899?secure=true&size=300" width="100px;" alt=""/><br />
+         <sub><b>Paulo Bocanegra</b></sub></a>
+      </td>
+      <td id="diego" align="center">
+         <a href="https://www.linkedin.com/in/diego-chavez-784310114">
+         <img src="https://secure.gravatar.com/avatar/883d91e6e71801506f51b55fcd83bc80?secure=true&size=300" width="100px;" alt=""/><br />
+         <sub><b>Diego Chavez</b></sub></a>
+      </td>
+      <td id="jack" align="center">
+         <a href="https://www.linkedin.com/in/jack-egbert">
+         <img src="https://secure.gravatar.com/avatar/40f4a9d5284a0425bf1c0e0c0b3c4ab4?secure=true&size=300" width="100px;" alt=""/><br />
+         <sub><b>Jack Egbert</b></sub></a>
+      </td>
+      <td id="mike" align="center">
+         <a href="https://github.com/mwmadsen67">
+         <img src="https://avatars.githubusercontent.com/u/45531900?v=4" width="100px;" alt=""/><br />
+         <sub><b>Mike Madsen</b></sub></a><br />
+      </td>
+   </tr>
+</table>
