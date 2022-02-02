@@ -1,7 +1,7 @@
 # Technical Overview
 
 #### Latest release
-> <a href="idk.com">v0.0.1<a/>
+> <a href="https://github.com/lyhourlay1/Quickly-healthy/releases/tag/v0.0.1">v0.0.1<a/>
 
 ## Table of contents
 ### 1. [Developer Commentary](https://github.com/lyhourlay1/Quickly-healthy/wiki/Developers)
