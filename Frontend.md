@@ -51,32 +51,60 @@ createAlert: (type, message) => dispatch(createAlert(type, message))
 
 
 ## Calendar
-The Map component takes in a list of doctors and the current user. The doctors contain coordinates of their offices.
-The map omits providers which do not cover the current user's insurance. In this case the default user has ```UnitedHealthCare```.
+The ```AppointmentFormContainer``` creates the calendar view for selecting an appointment date. It takes in a doctor's id
+and the current user. The component uses the ```Date``` standard built-in object to assemble a calendar grid.
+The doctor id is used to fetch the doctor's availability matching with the current user.
 
 ```javascript
-<Map doctors={doctors} currentUser={currentUser} />
+<AppointmentFormContainer doctorId={123} currentUser={currentUser} />
 ```
 
 <img width="400" src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/calendar.png" alt="calendar" ><br />
 
 
 ## Login
-The Map component takes in a list of doctors and the current user. The doctors contain coordinates of their offices.
-The map omits providers which do not cover the current user's insurance. In this case the default user has ```UnitedHealthCare```.
+A login is redirected to the home page if a user is logged in. Otherwise, access to the index
+page is allowed but all other redirects will return a user back to the login page. To continue
+forward with the application, the user must have an account registered.
 
 ```javascript
-<Map doctors={doctors} currentUser={currentUser} />
+const Auth = ({ component: Component, path, loggedIn, exact }) => (
+    <Route path={path} exact={exact} render={(props) =>
+            !loggedIn ? (
+                <Component {...props} />
+            ) : (
+                <Redirect to="/home" />
+            )
+        }
+    />
+);
+
+<AuthRoute exact path="/login" component={LoginFormContainer}/>
 ```
 
 <img width="250" src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/login.png" alt="login" ><br />
 
 ## Modal
-The Map component takes in a list of doctors and the current user. The doctors contain coordinates of their offices.
-The map omits providers which do not cover the current user's insurance. In this case the default user has ```UnitedHealthCare```.
+The component for updating/editing, deleting, or checking in pops up as a modal. It's the top most widget on the screen
+when activated.
 
 ```javascript
-<Map doctors={doctors} currentUser={currentUser} />
+switch (modal.modalType) {
+    case "appointmentDetails":
+        document.body.style.overflow = "hidden";
+        return <AppointmentDetails
+            appointment={modal.entity.appointment}
+            currentUser={modal.entity.currentUser} />;
+    case "updateProfile":
+        document.body.style.overflow = "hidden";
+        return <UpdateProfileFormContainer />;
+    case "checkIn":
+        document.body.style.overflow = "hidden";
+        return <CheckInContainer appointment={modal.entity.appointment} />;
+    default:
+        document.body.style.overflow = "scroll";
+        return null;
+}
 ```
 
 <img width="300" src="https://github.com/lyhourlay1/Quickly-healthy/wiki/images/popup.png" alt="popup" ><br />
