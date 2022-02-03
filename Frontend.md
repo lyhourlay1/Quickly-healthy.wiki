@@ -24,7 +24,7 @@ Frontend Technologies: React/Node.js and Google Maps API
 
 ## Map
 The Map component takes in a list of doctors and the current user. The doctors contain coordinates of their offices. 
-The map omits providers which do not cover the current user's insurance. In this case the default user has ```UnitedHealthCare```.
+The map omits providers which do not cover the current user's insurance. In this case the default user has ```UnitedHealthCare``` as their insurance.
 
 ```javascript
 <Map doctors={doctors} currentUser={currentUser} />

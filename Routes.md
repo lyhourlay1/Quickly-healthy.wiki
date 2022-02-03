@@ -45,6 +45,8 @@
 - ```GET /api/users/:id/image``` - Gets the user's profile image by user_id.
 - ```POST /api/users/:id/image``` - Adds the profile image for a user.
 
+<br />
+<br />
 
 <table>
   <tr>
